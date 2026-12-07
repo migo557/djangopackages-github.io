@@ -1,5 +1,10 @@
 <!-- GENERATOR_PLACEHOLDER -->
 
+## [2026-12-06]
+### Changed
+- Send a djangopackages User-Agent on all outbound HTTP ([#1855](https://github.com/djangopackages/djangopackages/pull/1855))
+- ⬆️ Bump the all-dependencies group with 11 updates ([#1853](https://github.com/djangopackages/djangopackages/pull/1853))
+
 ## [2026-11-30]
 ### Changed
 - [prek]: auto-update hooks ([#1851](https://github.com/djangopackages/djangopackages/pull/1851))
